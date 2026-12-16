@@ -1,0 +1,32 @@
+name: Unzip metadata
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract 888 metadata JSON files
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/kitsune-extract
+          mkdir -p /tmp/kitsune-extract
+          unzip -q kitsune-club-888-rarity-metadata.zip -d /tmp/kitsune-extract
+          count=$(find /tmp/kitsune-extract -type f -name '*.json' | wc -l)
+          echo "JSON files found: $count"
+          find /tmp/kitsune-extract -type f | sort | head -20
+          test "$count" -eq 888
+          for i in $(seq 1 888); do
+            found=$(find /tmp/kitsune-extract -type f -name "$i.json" | wc -l)
+            test "$found" -eq 1
+          done
+          find /tmp/kitsune-extract -type f -name '*.json' -exec cp {} . \;
+          test "$(ls -1 *.json | wc -l)" -eq 888
+          rm kitsune-club-888-rarity-metadata.zip
+          rm .github/workflows/unzip-metadata.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add 888 Kitsune Club metadata JSON files"
+          git push
