@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 880",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/880.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Mint Wolf Cut (Coral Thread)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Gold Chain Necklace"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Denim Kimono (Rare Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Sleepy (Quietly Bold 10)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Meteor Hammer (Phoenix Pattern 213)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

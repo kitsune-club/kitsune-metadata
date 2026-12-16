@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 438",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/438.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Teal Curls (Emerald Twist)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "None"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Kimono Jacket (Uncommon Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Big Grin (Serenely Noble)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Ornate Spear (Sakura Engraving)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

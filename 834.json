@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 834",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/834.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Magenta Twin Tails (Quartz Crest)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "BNB Cap"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Denim Kimono (Rare Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Cheerful (Warm Proud)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Longbow (Dragon Pattern 167)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

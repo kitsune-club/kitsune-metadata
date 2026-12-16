@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 841",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/841.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Crimson Hime Twin Tails (Obsidian Strand)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Fox Mask"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Royal Kimono Coat (Legendary Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Playful Wink (Proud Radiant)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Sniper Rifle (Dragon Seal 174)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

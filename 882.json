@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 882",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/882.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Black Buzz Cut (Coral Stream)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "BNB Cap"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Varsity Coat (Rare Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Surprised (Quietly Wild 12)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Mace (Phoenix Design 215)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

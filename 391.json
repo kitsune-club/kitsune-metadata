@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 391",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/391.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Violet Hime Twin Tails (Azure Strand)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Black Choker"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Varsity Coat (Rare Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Sly (Wildly Radiant)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Dual Pistols (Frost Accent)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

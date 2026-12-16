@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 442",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/442.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Teal Shaggy Layers (Emerald Plume)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Diamond Drop Earring"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Denim Kimono (Rare Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Joyful (Serenely Warm)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Meteor Hammer (Sakura Carving)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

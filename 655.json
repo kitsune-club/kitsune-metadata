@@ -1,0 +1,35 @@
+{
+  "name": "Kitsune 655",
+  "description": "An original anime PFP character from Kitsune Club on a clean pure white background, facing left and holding a weapon in hand, wearing a yellow and black BNB coin themed outfit with the BNB logo and KITSUNE streetwear branding printed into the clothing. Rarity is built from accessory, clothing, hair, and weapon traits.",
+  "image": "ipfs://REPLACE_WITH_IMAGES_CID/655.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "White"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Teal Twin Tails (Cobalt Mane)"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Diamond Drop Earring"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "BNB Hoodie Kimono (Common Edition)"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Laughing (Tenderly Playful)"
+    },
+    {
+      "trait_type": "Weapon",
+      "value": "Meteor Hammer (Eclipse Sigil)"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}
